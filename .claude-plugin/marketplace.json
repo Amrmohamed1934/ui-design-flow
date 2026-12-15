@@ -9,7 +9,7 @@
     {
       "name": "ui-design-flow",
       "source": "./",
-      "description": "Takes a web UI from brief to verified result in five phases: design system, direction, critique, guidelines audit and browser checks. Stops once so you can approve the direction and choose what to cut. Arabic and RTL aware.",
+      "description": "Takes a web UI from brief to verified result in a UX walkthrough and five phases: design system, direction, critique, guidelines audit and browser checks. Stops once so you can approve the direction and choose what to cut. Arabic and RTL aware.",
       "category": "design"
     }
   ]
